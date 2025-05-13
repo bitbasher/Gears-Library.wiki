@@ -17,7 +17,8 @@ k37z3r was working on [his fork](https://github.com/k37z3r/Gears-Library) of tha
 - bevel_herringbone_gear_pair(modul, gear_teeth, pinion_teeth, axis_angle=90, tooth_width, bore, pressure_angle = 20, helix_angle=0, together_built=true)
 - worm(modul, thread_starts, length, bore, pressure_angle=20, lead_angle=10, together_built=true)
 - worm_gear(modul, tooth_number, thread_starts, width, length, worm_bore, gear_bore, pressure_angle=20, lead_angle=0, optimized=true, together_built=true)
-
+## Constants and Functions
+[Constants and Functions](https://github.com/bitbasher/Gears-Library/wiki/xxx)
 ## Common Parameters
 Gears have many forms and the parameters of their construction are the parameters for these modules.
 The following diagrams show the derivation and the relationship between them.
